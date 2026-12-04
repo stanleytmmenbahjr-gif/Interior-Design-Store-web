@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#242424">
+    <meta name="description" content="STAN creates thoughtful architecture and interiors for the way people live, work, and gather.">
+    <title>STAN — Architecture &amp; Interior Design</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="site-shell">
+      <header class="site-header">
+        <a class="wordmark brand-link" href="#home" aria-label="STAN home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 18V11a7 7 0 0 1 14 0v7M9 18v-6a3 3 0 0 1 6 0v6M3 19h18"/></svg></span>
+          <span class="brand-type"><span class="brand-name">STAN<span class="wordmark-period">.</span></span><span class="brand-caption">Architecture Studio</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+          <span></span><span></span>
+        </button>
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+          <a href="#about" data-number="01">About Us</a>
+          <a href="#services" data-number="02">Our Services</a>
+          <a href="#portfolio" data-number="03">Portfolio</a>
+          <a href="#process" data-number="04">Process</a>
+          <a href="#contact" data-number="05">Contacts</a>
+          <a class="mobile-nav-cta" href="mailto:hello@stan.studio?subject=Architecture%20consultation">Start a project <span aria-hidden="true">↗</span></a>
+        </nav>
+        <a class="header-cta" href="mailto:hello@stan.studio?subject=Architecture%20consultation">Let's talk <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <div class="page-content">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+          <div class="hero-image">
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=2200&amp;q=88"
+              alt="Modern glass house nestled among mature trees"
+              fetchpriority="high"
+              loading="eager"
+              decoding="async"
+            >
+            <div class="hero-copy">
+              <p class="eyebrow hero-eyebrow glass-tag">Architecture · Interiors · Places</p>
+              <h1 id="hero-title">Designing Spaces<br>That Inspire &amp; Endure</h1>
+              <p>We transform visions into timeless architecture, blending innovative design with functional excellence.</p>
+            </div>
+          </div>
+          <a class="button button-dark hero-cta" href="mailto:hello@stan.studio?subject=Architecture%20consultation">Schedule a Free Consultation <span aria-hidden="true">↗</span></a>
+        </section>
+
+        <section class="about section-block" id="about" aria-labelledby="about-title">
+          <div class="about-copy">
+            <p class="eyebrow">A practice built around people</p>
+            <h2 id="about-title">About Company</h2>
+            <p class="body-copy">At STAN Architects, we believe that architecture is more than just buildings; it's about creating environments that enhance human experience.</p>
+            <div class="partner-row" aria-label="Featured in">
+              <span class="partner partner-cnbc">◈ CNBC</span>
+              <span class="partner partner-officend">officend</span>
+              <span class="partner partner-arconic"><span class="partner-mark" aria-hidden="true">⬡</span> ARCONIC</span>
+            </div>
+          </div>
+          <div class="statistics" aria-label="STAN Architects in numbers">
+            <article class="statistic">
+              <p class="statistic-number">25<span>+</span></p>
+              <p>Years of Excellence in<br>Architecture &amp; Design</p>
+            </article>
+            <article class="statistic">
+              <p class="statistic-number">500<span>+</span></p>
+              <p>Projects Successfully<br>Completed</p>
+            </article>
+            <article class="statistic">
+              <p class="statistic-number">98<span>%</span></p>
+              <p>Our Client Retention<br>Rate</p>
+            </article>
+            <article class="statistic">
+              <p class="statistic-number">15<span>+</span></p>
+              <p>Countries with Our<br>Projects</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="services section-block" id="services" aria-labelledby="services-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Thoughtful from the ground up</p>
+              <h2 id="services-title">Services we provide</h2>
+            </div>
+            <div class="carousel-controls" aria-label="Service carousel controls">
+              <button class="carousel-button carousel-previous" type="button" aria-label="Scroll services left" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"/></svg>
+              </button>
+              <button class="carousel-button carousel-next" type="button" aria-label="Scroll services right" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="services-viewport">
+            <div class="services-track">
+              <article class="service-card">
+                <a class="service-image" href="#contact" aria-label="Discuss an architecture design project">
+                  <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Contemporary timber and stone home exterior" loading="lazy" decoding="async">
+                  <span class="service-number">01</span>
+                </a>
+                <h3>Arch Design</h3>
+                <p>From initial concept development and schematic design.</p>
+              </article>
+              <article class="service-card">
+                <a class="service-image" href="#contact" aria-label="Discuss an interior design project">
+                  <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Warm minimalist living room with sculptural furniture" loading="lazy" decoding="async">
+                  <span class="service-number">02</span>
+                </a>
+                <h3>Interior Design</h3>
+                <p>Creating cohesive interior spaces that reflect your style.</p>
+              </article>
+              <article class="service-card">
+                <a class="service-image" href="#contact" aria-label="Discuss an urban planning project">
+                  <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Landscaped courtyard connecting modern architecture and nature" loading="lazy" decoding="async">
+                  <span class="service-number">03</span>
+                </a>
+                <h3>Urban Planning</h3>
+                <p>Designing the spaces between buildings and outdoors.</p>
+              </article>
+              <article class="service-card">
+                <a class="service-image" href="#contact" aria-label="Discuss a project management enquiry">
+                  <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Design team reviewing plans around a table" loading="lazy" decoding="async">
+                  <span class="service-number">04</span>
+                </a>
+                <h3>Project Manage</h3>
+                <p>Overseeing and controlling the entire construction process.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="process section-block" id="process" aria-labelledby="process-title">
+          <div class="process-intro">
+            <p class="eyebrow">A clear path, considered at every step</p>
+            <h2 id="process-title">From first sketch to final handover.</h2>
+          </div>
+          <div class="process-steps">
+            <article><span>01</span><h3>Discover</h3><p>We listen closely and understand the way you want to live, work, and gather.</p></article>
+            <article><span>02</span><h3>Design</h3><p>We turn those ideas into a thoughtful, buildable vision together.</p></article>
+            <article><span>03</span><h3>Deliver</h3><p>We guide the details through construction and bring the vision to life.</p></article>
+          </div>
+        </section>
+
+        <section class="portfolio section-block" id="portfolio" aria-labelledby="portfolio-title">
+          <div class="portfolio-grid">
+            <div class="portfolio-column portfolio-column-one">
+              <div class="portfolio-intro">
+                <p class="eyebrow">Selected work · 2021—2025</p>
+                <h2 id="portfolio-title">Our Portfolio of Pioneering Design</h2>
+                <p class="body-copy">Explore our selected works that demonstrate our commitment to design excellence, innovation, and client satisfaction.</p>
+              </div>
+              <a class="project-card project-office" href="#contact" aria-label="Enquire about the New York Office project">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="Sunlit contemporary New York office interior" loading="lazy" decoding="async">
+                <span class="project-caption">New York Office <span aria-hidden="true">↗</span></span>
+              </a>
+            </div>
+            <div class="portfolio-column portfolio-column-two">
+              <a class="project-card project-restaurant" href="#contact" aria-label="Enquire about the Commercial Restaurant project">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="Modern restaurant interior with warm wood and intimate lighting" loading="lazy" decoding="async">
+                <span class="project-caption">Commercial Restaurant <span aria-hidden="true">↗</span></span>
+              </a>
+              <a class="project-card project-hotel" href="#contact" aria-label="Enquire about the Hotel Rooms project">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="Quiet luxury hotel bedroom with soft natural materials" loading="lazy" decoding="async">
+                <span class="project-caption">Hotel Rooms <span aria-hidden="true">↗</span></span>
+              </a>
+            </div>
+            <div class="portfolio-column portfolio-column-three">
+              <a class="project-card project-house" href="#contact" aria-label="Enquire about the Private House project">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="Private contemporary house framed by mature trees" loading="lazy" decoding="async">
+                <span class="project-caption">Private House <span aria-hidden="true">↗</span></span>
+              </a>
+              <a class="button button-outline more-projects" href="#more-projects" aria-expanded="false" aria-controls="more-projects">See More Projects <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="more-projects-grid" id="more-projects" hidden>
+            <a class="project-card" href="#contact" aria-label="Enquire about the Garden Pavilion project">
+              <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="Contemporary home opening onto a garden terrace" loading="lazy" decoding="async">
+              <span class="project-caption">Garden Pavilion <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="project-card" href="#contact" aria-label="Enquire about the Quiet House project">
+              <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="Minimalist residence set in a lush green landscape" loading="lazy" decoding="async">
+              <span class="project-caption">Quiet House <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="project-card" href="#contact" aria-label="Enquire about the City Residence project">
+              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="Understated contemporary residence interior" loading="lazy" decoding="async">
+              <span class="project-caption">City Residence <span aria-hidden="true">↗</span></span>
+            </a>
+          </div>
+        </section>
+
+        <section class="contact-section section-block" id="contact" aria-labelledby="contact-title">
+          <div class="contact-intro">
+            <p class="eyebrow">Start a conversation</p>
+            <h2 id="contact-title">Let’s make something meaningful.</h2>
+            <p>Tell us a little about the space you have in mind. We’ll take it from there, together.</p>
+            <div class="contact-details">
+              <span class="contact-detail-label">Prefer email?</span>
+              <a href="mailto:hello@apexarc.studio">hello@apexarc.studio <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name">Your name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required>
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Email address</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="jane@example.com" required>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="project-type">What are you planning?</label>
+              <select id="project-type" name="project-type" required>
+                <option value="" disabled selected>Select a project type</option>
+                <option>Architecture</option>
+                <option>Interior Design</option>
+                <option>Urban Planning</option>
+                <option>Project Management</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="contact-message">A little about your project</label>
+              <textarea id="contact-message" name="message" rows="3" placeholder="Location, scope, timing — anything you’d like us to know." required></textarea>
+            </div>
+            <div class="form-submit-row">
+              <button class="button button-dark contact-submit" type="submit">Send an Inquiry <span aria-hidden="true">↗</span></button>
+              <p class="form-note">Opens a draft in your email app.<br>Your details aren’t stored here.</p>
+            </div>
+          </form>
+        </section>
+
+        <footer class="site-footer">
+          <div>
+            <p class="eyebrow">Have a place in mind?</p>
+            <h2>Let's make room for something remarkable.</h2>
+          </div>
+          <a class="button button-dark footer-cta" href="mailto:hello@apexarc.studio?subject=Architecture%20consultation">Schedule a Free Consultation <span aria-hidden="true">↗</span></a>
+          <div class="footer-bottom">
+            <a class="wordmark" href="#home">STAN<span class="wordmark-period">.</span></a>
+            <span>Architecture shaped around life.</span>
+            <span>© <span id="current-year">2025</span> STAN Studio</span>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
